@@ -1,0 +1,21 @@
+# Optional: Postgres parity for local dev / staging.
+# Use only when you want to test against Postgres instead of SQLite.
+#
+#   docker compose up -d
+#   export DATABASE_URL="postgresql+psycopg://tj:tj@localhost:5432/tj_ranker"
+#   tj seed && tj scrape all && tj score && tj serve
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: tj
+      POSTGRES_PASSWORD: tj
+      POSTGRES_DB: tj_ranker
+    ports:
+      - "5432:5432"
+    volumes:
+      - tj_pgdata:/var/lib/postgresql/data
+
+volumes:
+  tj_pgdata:

@@ -1,0 +1,262 @@
+[
+  {
+    "slug": "elote-chips",
+    "name": "Elote Corn Chip Dippers",
+    "type": "chip",
+    "aliases": ["elote chips", "elote corn chips", "elote dippers", "corn chip dippers", "elote"],
+    "tj_url": "https://www.traderjoes.com/home/products/pdp/elote-corn-chip-dippers"
+  },
+  {
+    "slug": "chili-lime-rolled-tortilla-chips",
+    "name": "Chili & Lime Flavored Rolled Corn Tortilla Chips",
+    "type": "chip",
+    "aliases": ["chili lime chips", "chili lime rolled chips", "chili & lime chips", "chili lime tortilla chips", "rolled chili lime"]
+  },
+  {
+    "slug": "ghost-pepper-potato-chips",
+    "name": "Ghost Pepper Potato Chips",
+    "type": "chip",
+    "aliases": ["ghost pepper chips", "ghost pepper potato chips"]
+  },
+  {
+    "slug": "olive-oil-potato-chips",
+    "name": "Olive Oil Potato Chips",
+    "type": "chip",
+    "aliases": ["olive oil chips", "tj olive oil chips"]
+  },
+  {
+    "slug": "kettle-cooked-potato-chips",
+    "name": "Kettle Cooked Potato Chips",
+    "type": "chip",
+    "aliases": ["kettle chips", "tj kettle chips"]
+  },
+  {
+    "slug": "salt-vinegar-potato-chips",
+    "name": "Salt & Vinegar Potato Chips",
+    "type": "chip",
+    "aliases": ["salt and vinegar chips", "s&v chips", "salt vinegar chips"]
+  },
+  {
+    "slug": "everything-pretzel-thins",
+    "name": "Everything Pretzel Thins",
+    "type": "chip",
+    "aliases": ["everything pretzels", "everything pretzel thins"]
+  },
+  {
+    "slug": "plantain-chips",
+    "name": "Plantain Chips",
+    "type": "chip",
+    "aliases": ["plantain chips", "tj plantain chips"]
+  },
+  {
+    "slug": "pita-chips",
+    "name": "Pita Chips",
+    "type": "chip",
+    "aliases": ["pita chips", "tj pita chips"]
+  },
+  {
+    "slug": "veggie-and-flaxseed-tortilla-chips",
+    "name": "Veggie & Flaxseed Tortilla Chips",
+    "type": "chip",
+    "aliases": ["veggie chips", "flaxseed chips", "veggie flaxseed chips"]
+  },
+  {
+    "slug": "scandinavian-swimmers",
+    "name": "Bay Blend Tortilla Chips",
+    "type": "chip",
+    "aliases": ["bay blend chips", "bay blend tortilla chips", "tj bay blend"]
+  },
+  {
+    "slug": "white-corn-tortilla-chips",
+    "name": "White Corn Tortilla Chips",
+    "type": "chip",
+    "aliases": ["white corn chips", "white corn tortilla chips", "tj tortilla chips"]
+  },
+  {
+    "slug": "blue-corn-tortilla-chips",
+    "name": "Organic Blue Corn Tortilla Chips",
+    "type": "chip",
+    "aliases": ["blue corn chips", "blue corn tortilla chips"]
+  },
+  {
+    "slug": "yellow-corn-tortilla-chips",
+    "name": "Organic Yellow Corn Tortilla Chips",
+    "type": "chip",
+    "aliases": ["yellow corn chips", "yellow corn tortilla chips"]
+  },
+  {
+    "slug": "soy-flax-tortilla-chips",
+    "name": "Soy & Flaxseed Tortilla Chips",
+    "type": "chip",
+    "aliases": ["soy flax chips", "soy flaxseed chips"]
+  },
+  {
+    "slug": "trek-mix-chips",
+    "name": "Trek Mix Pita Chips",
+    "type": "chip",
+    "aliases": ["trek mix"]
+  },
+  {
+    "slug": "sweet-potato-tortilla-chips",
+    "name": "Sweet Potato Tortilla Chips",
+    "type": "chip",
+    "aliases": ["sweet potato chips", "sweet potato tortilla chips"]
+  },
+  {
+    "slug": "thai-lime-chili-cashews",
+    "name": "Patio Chips",
+    "type": "chip",
+    "aliases": ["patio chips"]
+  },
+  {
+    "slug": "jalapeno-potato-chips",
+    "name": "Jalapeno Potato Chips",
+    "type": "chip",
+    "aliases": ["jalapeno chips", "jalapeño chips", "jalapeno potato chips"]
+  },
+  {
+    "slug": "honey-dijon-potato-chips",
+    "name": "Honey Dijon Potato Chips",
+    "type": "chip",
+    "aliases": ["honey dijon chips", "honey mustard chips"]
+  },
+
+  {
+    "slug": "cilantro-jalapeno-hummus",
+    "name": "Cilantro Jalapeño Hummus",
+    "type": "dip",
+    "aliases": ["cilantro jalapeno hummus", "cilantro hummus", "jalapeno hummus", "cilantro jalapeño hummus"]
+  },
+  {
+    "slug": "spicy-hummus",
+    "name": "Spicy Hummus",
+    "type": "dip",
+    "aliases": ["spicy hummus", "tj spicy hummus"]
+  },
+  {
+    "slug": "mediterranean-hummus",
+    "name": "Mediterranean Hummus",
+    "type": "dip",
+    "aliases": ["mediterranean hummus", "med hummus"]
+  },
+  {
+    "slug": "everything-but-the-bagel-greek-style-cream-cheese",
+    "name": "Everything but the Bagel Greek Style Cream Cheese",
+    "type": "dip",
+    "aliases": ["everything bagel cream cheese", "ebtb cream cheese", "everything but the bagel cream cheese"]
+  },
+  {
+    "slug": "spinach-and-kale-greek-yogurt-dip",
+    "name": "Spinach & Kale Greek Yogurt Dip",
+    "type": "dip",
+    "aliases": ["spinach kale dip", "spinach and kale dip", "spinach kale yogurt dip"]
+  },
+  {
+    "slug": "everything-but-the-elote-seasoning-dip",
+    "name": "Everything but the Elote Seasoned Dip",
+    "type": "dip",
+    "aliases": ["elote dip", "ebte dip", "everything but the elote dip"]
+  },
+  {
+    "slug": "guacamole-autentico",
+    "name": "Avocado's Number Guacamole to Go",
+    "type": "dip",
+    "aliases": ["guacamole to go", "avocado's number guac", "guac to go", "tj guacamole"]
+  },
+  {
+    "slug": "chunky-guacamole",
+    "name": "Chunky Guacamole",
+    "type": "dip",
+    "aliases": ["chunky guacamole", "chunky guac"]
+  },
+  {
+    "slug": "salsa-autentica",
+    "name": "Salsa Autentica",
+    "type": "dip",
+    "aliases": ["salsa autentica", "autentica salsa"]
+  },
+  {
+    "slug": "double-roasted-salsa",
+    "name": "Double Roasted Salsa",
+    "type": "dip",
+    "aliases": ["double roasted salsa"]
+  },
+  {
+    "slug": "salsa-verde",
+    "name": "Hatch Valley Salsa",
+    "type": "dip",
+    "aliases": ["hatch valley salsa", "hatch salsa", "salsa verde"]
+  },
+  {
+    "slug": "corn-and-chile-tomato-less-salsa",
+    "name": "Corn & Chile Tomato-less Salsa",
+    "type": "dip",
+    "aliases": ["corn salsa", "corn and chile salsa", "tomato-less salsa", "corn chile salsa"]
+  },
+  {
+    "slug": "pico-de-gallo",
+    "name": "Pico de Gallo",
+    "type": "dip",
+    "aliases": ["pico de gallo", "tj pico"]
+  },
+  {
+    "slug": "fire-roasted-tomato-salsa",
+    "name": "Fire Roasted Tomato Salsa",
+    "type": "dip",
+    "aliases": ["fire roasted salsa", "fire roasted tomato salsa"]
+  },
+  {
+    "slug": "spinach-artichoke-dip",
+    "name": "Spinach & Artichoke Dip",
+    "type": "dip",
+    "aliases": ["spinach artichoke dip", "spin art dip", "spinach and artichoke dip"]
+  },
+  {
+    "slug": "crunchy-curls",
+    "name": "Restaurant Style French Onion Dip",
+    "type": "dip",
+    "aliases": ["french onion dip", "restaurant style french onion dip"]
+  },
+  {
+    "slug": "tzatziki",
+    "name": "Tzatziki Creamy Garlic Cucumber Dip",
+    "type": "dip",
+    "aliases": ["tzatziki", "tzatziki dip", "cucumber dip"]
+  },
+  {
+    "slug": "vegan-kale-cashew-basil-pesto",
+    "name": "Vegan Kale, Cashew & Basil Pesto",
+    "type": "dip",
+    "aliases": ["vegan pesto", "kale cashew basil pesto", "kale cashew pesto", "vegan kale pesto"]
+  },
+  {
+    "slug": "olive-tapenade",
+    "name": "Olive Tapenade",
+    "type": "dip",
+    "aliases": ["olive tapenade"]
+  },
+  {
+    "slug": "edamame-hummus",
+    "name": "Edamame Hummus",
+    "type": "dip",
+    "aliases": ["edamame hummus"]
+  },
+  {
+    "slug": "white-bean-and-basil-hummus",
+    "name": "White Bean & Basil Hummus",
+    "type": "dip",
+    "aliases": ["white bean hummus", "white bean basil hummus"]
+  },
+  {
+    "slug": "smoky-peach-salsa",
+    "name": "Smoky Peach Salsa",
+    "type": "dip",
+    "aliases": ["smoky peach salsa", "peach salsa"]
+  },
+  {
+    "slug": "mango-and-peach-salsa",
+    "name": "Mango & Peach Salsa",
+    "type": "dip",
+    "aliases": ["mango peach salsa", "mango and peach salsa"]
+  }
+]

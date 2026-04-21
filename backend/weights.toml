@@ -1,0 +1,22 @@
+# Tunable scoring weights. Keep in [0, 1]; they don't have to sum to 1.
+# Final score is multiplied by 100 for display.
+
+[product]
+mentions = 0.45      # log(mention_count + 1) / log(MAX_MENTIONS + 1)
+sentiment = 0.30     # avg sentiment in [-1, 1] -> rescaled to [0, 1]
+recency = 0.15       # exponential decay, half-life 365 days
+authority = 0.10     # source authority boost (CCA, established blogs, high-upvote)
+
+[combo]
+mentions = 0.55
+sentiment = 0.35
+recency = 0.10
+
+[authority_weights]
+cca = 1.0
+blog = 0.6
+youtube = 0.4
+reddit = 0.3   # baseline; per-mention boost from upvotes layered on top
+
+[recency]
+half_life_days = 365
